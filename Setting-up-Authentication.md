@@ -10,7 +10,7 @@ Follow this guide to generate an API Token for use with action.
 Example workflow:
 ```yaml
     - name: Clear Cloudflare cache
-      uses: Cyb3r-Jak3/cloudflare-cache-cleaner@<Latest Release>
+      uses: Cyb3r-Jak3/action-cloudflare-cache@<Latest Release>
       env:
         zone: ${{ secrets.CLOUDFLARE_ZONE }}
         api_token: ${{ secrets.CLOUDFLARE_TOKEN }}
